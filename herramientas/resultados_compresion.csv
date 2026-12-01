@@ -1,0 +1,8 @@
+﻿"Clip";"Duracion_s";"Antes_KB";"Despues_KB";"Reduccion_pct";"Antes_Mbps";"Despues_Mbps";"Antes";"Despues"
+"clip1";"5,4";"1116";"660";"40,8";"1,71";"1";"h264 Baseline 832x464 60fps";"h264 High 832x464 30fps"
+"clip2";"10,8";"2217";"1335";"39,8";"1,68";"1";"h264 Baseline 832x464 60fps";"h264 High 832x464 30fps"
+"clip3";"4,5";"944";"288";"69,5";"1,72";"0,52";"h264 Baseline 832x464 60fps";"h264 High 832x464 30fps"
+"clip4";"8,8";"1812";"643";"64,5";"1,68";"0,59";"h264 Baseline 832x464 59.94fps";"h264 High 832x464 30fps"
+"final3";"12,3";"2535";"1247";"50,8";"1,69";"0,82";"h264 Baseline 832x464 60fps";"h264 High 832x464 30fps"
+"final4";"10,6";"2197";"1046";"52,4";"1,69";"0,8";"h264 Baseline 832x464 59.94fps";"h264 High 832x464 30fps"
+"final5";"10,5";"2162";"954";"55,9";"1,69";"0,74";"h264 Baseline 832x464 60fps";"h264 High 832x464 30fps"
