@@ -1,0 +1,287 @@
+{
+  "activeTimelineId": "TL1",
+  "clips": [
+    {
+      "duration": 3.510000705718994,
+      "fadeIn": 0.0,
+      "fadeOut": 0.0,
+      "filters": [],
+      "id": "c2",
+      "kind": "video",
+      "mediaId": "m1",
+      "name": "final2.mp4",
+      "offsetX": 0.0,
+      "offsetY": 0.0,
+      "opacity": 1.0,
+      "preservePitch": true,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "sourceStart": 0.0,
+      "speed": 1.0,
+      "start": 0.0,
+      "trackId": "T4",
+      "videoEffects": [],
+      "volume": 1.0
+    },
+    {
+      "duration": 5.0699992179870605,
+      "fadeIn": 0.0,
+      "fadeOut": 0.0,
+      "filters": [],
+      "id": "c3",
+      "kind": "video",
+      "mediaId": "m1",
+      "name": "final2.mp4",
+      "offsetX": 0.0,
+      "offsetY": 0.0,
+      "opacity": 1.0,
+      "preservePitch": true,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "sourceStart": 3.510000705718994,
+      "speed": 1.0,
+      "start": 3.510000705718994,
+      "trackId": "T4",
+      "videoEffects": [],
+      "volume": 1.0
+    },
+    {
+      "duration": 1.9400000762939449,
+      "fadeIn": 0.0,
+      "fadeOut": 0.0,
+      "filters": [],
+      "id": "c4",
+      "kind": "video",
+      "mediaId": "m1",
+      "name": "final2.mp4",
+      "offsetX": 0.0,
+      "offsetY": 0.0,
+      "opacity": 1.0,
+      "preservePitch": true,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "sourceStart": 8.579999923706055,
+      "speed": 1.0,
+      "start": 8.579999923706055,
+      "trackId": "T4",
+      "videoEffects": [],
+      "volume": 1.0
+    },
+    {
+      "duration": 5.069999462127685,
+      "fadeIn": 0.0,
+      "fadeOut": 0.0,
+      "filters": [],
+      "id": "c6",
+      "kind": "audio",
+      "mediaId": "m5",
+      "name": "jeremayjimenez-greece-eas-alarm-451404.mp3",
+      "offsetX": 0.0,
+      "offsetY": 0.0,
+      "opacity": 1.0,
+      "preservePitch": true,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "sourceStart": 0.0,
+      "speed": 1.0,
+      "start": 3.510000705718994,
+      "trackId": "T3",
+      "videoEffects": [],
+      "volume": 1.0
+    }
+  ],
+  "concat": "0.1.0",
+  "fonts": [],
+  "media": [
+    {
+      "audioCodec": null,
+      "duration": 10.52,
+      "frameRate": 60.0,
+      "frameRateFraction": "60/1",
+      "hasAudio": false,
+      "height": 464,
+      "id": "m1",
+      "kind": "video",
+      "name": "final2.mp4",
+      "path": "C:\\Users\\javie\\OneDrive - Universidad de Castilla-La Mancha\\Universidad\\4ºAño\\1º Cuatrimestre\\Multimedia\\Lab\\Multimedia-Lab2026\\brutos\\final2.mp4",
+      "videoCodec": "h264",
+      "width": 832
+    },
+    {
+      "audioCodec": "mp3",
+      "audioTracks": [
+        {
+          "channels": 1,
+          "codec": "mp3",
+          "index": 0,
+          "sampleRate": 48000
+        }
+      ],
+      "duration": 10.056,
+      "frameRate": null,
+      "frameRateFraction": null,
+      "hasAudio": true,
+      "height": null,
+      "id": "m5",
+      "kind": "audio",
+      "name": "jeremayjimenez-greece-eas-alarm-451404.mp3",
+      "path": "C:\\Users\\javie\\Downloads\\jeremayjimenez-greece-eas-alarm-451404.mp3",
+      "videoCodec": null,
+      "width": null
+    }
+  ],
+  "name": "multimedia_final2",
+  "timelines": [
+    {
+      "clips": [
+        {
+          "duration": 3.510000705718994,
+          "fadeIn": 0.0,
+          "fadeOut": 0.0,
+          "filters": [],
+          "id": "c2",
+          "kind": "video",
+          "mediaId": "m1",
+          "name": "final2.mp4",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "opacity": 1.0,
+          "preservePitch": true,
+          "rotation": 0.0,
+          "scale": 1.0,
+          "sourceStart": 0.0,
+          "speed": 1.0,
+          "start": 0.0,
+          "trackId": "T4",
+          "videoEffects": [],
+          "volume": 1.0
+        },
+        {
+          "duration": 5.0699992179870605,
+          "fadeIn": 0.0,
+          "fadeOut": 0.0,
+          "filters": [],
+          "id": "c3",
+          "kind": "video",
+          "mediaId": "m1",
+          "name": "final2.mp4",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "opacity": 1.0,
+          "preservePitch": true,
+          "rotation": 0.0,
+          "scale": 1.0,
+          "sourceStart": 3.510000705718994,
+          "speed": 1.0,
+          "start": 3.510000705718994,
+          "trackId": "T4",
+          "videoEffects": [],
+          "volume": 1.0
+        },
+        {
+          "duration": 1.9400000762939449,
+          "fadeIn": 0.0,
+          "fadeOut": 0.0,
+          "filters": [],
+          "id": "c4",
+          "kind": "video",
+          "mediaId": "m1",
+          "name": "final2.mp4",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "opacity": 1.0,
+          "preservePitch": true,
+          "rotation": 0.0,
+          "scale": 1.0,
+          "sourceStart": 8.579999923706055,
+          "speed": 1.0,
+          "start": 8.579999923706055,
+          "trackId": "T4",
+          "videoEffects": [],
+          "volume": 1.0
+        },
+        {
+          "duration": 5.069999462127685,
+          "fadeIn": 0.0,
+          "fadeOut": 0.0,
+          "filters": [],
+          "id": "c6",
+          "kind": "audio",
+          "mediaId": "m5",
+          "name": "jeremayjimenez-greece-eas-alarm-451404.mp3",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "opacity": 1.0,
+          "preservePitch": true,
+          "rotation": 0.0,
+          "scale": 1.0,
+          "sourceStart": 0.0,
+          "speed": 1.0,
+          "start": 3.510000705718994,
+          "trackId": "T3",
+          "videoEffects": [],
+          "volume": 1.0
+        }
+      ],
+      "id": "TL1",
+      "name": "Timeline 1",
+      "tracks": [
+        {
+          "id": "T1",
+          "muted": false,
+          "visible": true
+        },
+        {
+          "id": "T2",
+          "muted": false,
+          "visible": true
+        },
+        {
+          "id": "T3",
+          "muted": false,
+          "visible": true
+        },
+        {
+          "id": "T4",
+          "muted": false,
+          "visible": true
+        }
+      ],
+      "video": {
+        "height": 1080,
+        "rateDen": 1,
+        "rateNum": 60,
+        "width": 1920
+      }
+    }
+  ],
+  "tracks": [
+    {
+      "id": "T1",
+      "muted": false,
+      "visible": true
+    },
+    {
+      "id": "T2",
+      "muted": false,
+      "visible": true
+    },
+    {
+      "id": "T3",
+      "muted": false,
+      "visible": true
+    },
+    {
+      "id": "T4",
+      "muted": false,
+      "visible": true
+    }
+  ],
+  "version": 1,
+  "video": {
+    "height": 1080,
+    "rateDen": 1,
+    "rateNum": 60,
+    "width": 1920
+  }
+}
